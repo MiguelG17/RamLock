@@ -11,6 +11,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.fragment.app.FragmentActivity
+import com.tuidev.ramlock.BuildConfig
 import com.tuidev.ramlock.data.AppDatabase
 import com.tuidev.ramlock.data.SecurityPreferencesRepository
 import com.tuidev.ramlock.data.VaultFileStorage
@@ -69,11 +70,13 @@ class MainActivity : FragmentActivity() {
             Log.e("RamLock", "Uncaught exception in thread ${thread.name}", throwable)
         }
 
-        // Block screenshots, screen recording, and recent apps preview thumbnails
-        window.setFlags(
-            WindowManager.LayoutParams.FLAG_SECURE,
-            WindowManager.LayoutParams.FLAG_SECURE
-        )
+        // Block screenshots, screen recording, and recent apps preview thumbnails in Release builds
+        if (!BuildConfig.DEBUG) {
+            window.setFlags(
+                WindowManager.LayoutParams.FLAG_SECURE,
+                WindowManager.LayoutParams.FLAG_SECURE
+            )
+        }
 
         enableEdgeToEdge()
 

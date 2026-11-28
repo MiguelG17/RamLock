@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">RamLock</string>
+    <string name="unnamed_file">archivo_sin_nombre</string>
+    <string name="protected_file">archivo protegido</string>
+    <string name="protected_files">archivos protegidos</string>
+    <string name="active_ram">RAM activa</string>
+    <string name="options">Opciones</string>
+    <string name="lock_vault">Bloquear caja fuerte</string>
+    <string name="unlock_vault">Desbloquear caja fuerte</string>
+    <string name="your_vault_is_empty">Tu caja fuerte está vacía</string>
+    <string name="locked_vault">Caja fuerte bloqueada</string>
+    <string name="add_file">Añadir archivo</string>
+    <string name="add">Añadir</string>
+    <string name="file">Archivo</string>
+    <string name="close">Cerrar</string>
+    <string name="enter_password">Introduce la contraseña</string>
+    <string name="encrypt_and_save">Cifrar y guardar</string>
+    <string name="decipher_and_extract">Descifrar y extraer</string>
+    <string name="cancel">Cancelar</string>
+    <string name="pwd_from_file">Contraseña para el archivo</string>
+    <string name="unrecoverable_pwd">Cada contraseña es única para este archivo. Si la olvidas, la información será irrecuperable.</string>
+    <string name="remove_from_vault">Eliminar de la caja fuerte</string>
+    <string name="delete_file">Eliminar archivo</string>
+    <string name="delete">Eliminar</string>
+    <string name="soon">Próximamente</string>
+    <string name="panic_password">Clave de pánico (Borrar todo)</string>
+    <string name="change_password_fingerprint">Cambiar contraseña / Huella</string>
+    <string name="vault_configuration">Configuración de la caja fuerte</string>
+    <string name="enter_master_pwd">Introduce tu contraseña maestra para cifrar la sesión efímera en la memoria RAM.</string>
+    <string name="master_pwd">Contraseña maestra</string>
+    <string name="show_pwd">Mostrar contraseña</string>
+    <string name="delete_file_question">¿Eliminar archivo?</string>
+    <string name="delete_confirmation_message">¿Estás seguro de que deseas eliminar permanentemente \"%1$s\"? Esta acción no se puede deshacer.</string>
+    <string name="unlock_file">Desbloquear archivo</string>
+    <string name="decrypt">Descifrar</string>
+    <string name="could_not_decode_image">No se pudo decodificar la imagen.</string>
+    <string name="open_with">Abrir con…</string>
+    <string name="decrypt_and_remove">El archivo será descifrado, guardado en tu dispositivo y eliminado de la caja fuerte.</string>
+    <string name="delete_from_disk">Eliminado del disco fuera de la aplicación</string>
+    <string name="click_add_button">Toca el botón \'Añadir\' para cifrar y mover de forma segura tu primer archivo a la caja fuerte.</string>
+
+    <string name="error_empty_password">La contraseña no puede estar vacía</string>
+    <string name="error_file_too_large">El archivo es demasiado grande (%1$s MB). El límite máximo es de 150 MB para un procesamiento seguro en RAM.</string>
+    <string name="error_could_not_read_file">No se pudo leer el archivo seleccionado.</string>
+    <string name="msg_file_encrypted_and_moved">Archivo \"%1$s\" cifrado y movido a la caja fuerte.</string>
+    <string name="msg_file_encrypted">Archivo \"%1$s\" cifrado en la caja fuerte.</string>
+    <string name="error_during_encryption">Error de cifrado: %1$s</string>
+    <string name="error_generic">Error: %1$s</string>
+    <string name="error_file_not_found_in_storage">Error: El archivo físico no existe en el almacenamiento privado.</string>
+    <string name="error_incorrect_password">Contraseña incorrecta o archivo dañado.</string>
+    <string name="error_could_not_write_destination">No se pudo escribir en el destino seleccionado.</string>
+    <string name="msg_file_extracted">Archivo \"%1$s\" extraído y eliminado de la caja fuerte.</string>
+    <string name="error_saving_extracted_file">Error al guardar el archivo extraído: %1$s</string>
+    <string name="msg_file_deleted">Archivo eliminado de la caja fuerte</string>
+    <string name="error_deleting_file">Error al eliminar el archivo</string>
+    <string name="progress_encrypting">Cifrando archivo…</string>
+    <string name="progress_decrypting">Descifrando archivo…</string>
+
+    <!-- Onboarding Strings -->
+    <string name="onboarding_welcome_title">Bienvenido a RamLock</string>
+    <string name="onboarding_welcome_subtitle">La caja fuerte efímera en memoria RAM sin rastro para tus archivos más confidenciales.</string>
+    <string name="onboarding_features_title">Seguridad sin concesiones</string>
+    <string name="onboarding_features_subtitle">Los archivos se cifran con AES-256-GCM y Argon2 impulsados por Rust. Las claves de descifrado solo existen en la RAM durante las sesiones activas.</string>
+    <string name="onboarding_setup_title">Configuración de seguridad</string>
+    <string name="onboarding_setup_subtitle">Configura cómo deseas desbloquear tu caja fuerte. Debes elegir al menos un método de autenticación.</string>
+    <string name="onboarding_pin_label">PIN / Contraseña maestra</string>
+    <string name="onboarding_pin_placeholder">Introduce el PIN o contraseña maestra</string>
+    <string name="onboarding_biometrics_label">Habilitar desbloqueo por huella / biométrico</string>
+    <string name="onboarding_biometrics_desc">Usa la huella dactilar o el reconocimiento facial de tu dispositivo para desbloquear rápidamente la caja fuerte</string>
+    <string name="onboarding_panic_switch">Configurar clave de pánico (Opcional)</string>
+    <string name="onboarding_panic_desc">Introducir esta clave durante el desbloqueo borrará permanentemente y al instante todos los datos de la caja fuerte</string>
+    <string name="onboarding_panic_label">Clave / Contraseña de pánico</string>
+    <string name="onboarding_panic_placeholder">Introduce la clave de pánico</string>
+    <string name="error_same_panic_and_master_pin">La clave maestra y la clave de pánico no pueden ser la misma.</string>
+    <string name="onboarding_validation_warning">Selecciona al menos un método de autenticación (PIN o Huella) para continuar.</string>
+    <string name="onboarding_btn_next">Siguiente</string>
+    <string name="onboarding_btn_back">Atrás</string>
+    <string name="onboarding_btn_finish">Finalizar configuración</string>
+
+    <!-- Biometric & Unlock Strings -->
+    <string name="biometric_prompt_title">Desbloquear caja fuerte RamLock</string>
+    <string name="biometric_prompt_subtitle">Autentícate con huella dactilar o rostro para descifrar la sesión</string>
+    <string name="biometric_prompt_cancel">Usar PIN maestro</string>
+    <string name="panic_wipe_success">Clave de pánico de emergencia activada: Todos los datos de la caja fuerte se han borrado permanentemente.</string>
+    <string name="unlock_with_biometrics">Desbloquear con huella</string>
+
+    <!-- Settings / Security Options Strings -->
+    <string name="settings_security_title">Ajustes de seguridad</string>
+    <string name="settings_master_pin_title">PIN / Contraseña maestra</string>
+    <string name="settings_master_pin_desc">Cambia tu PIN de desbloqueo principal</string>
+    <string name="settings_biometrics_title">Desbloqueo por huella</string>
+    <string name="settings_biometrics_desc">Autentícate rápidamente con biometría</string>
+    <string name="settings_panic_title">Clave de pánico (Borrado de emergencia)</string>
+    <string name="settings_panic_desc">Borra todos los datos de la caja fuerte si se introduce al iniciar sesión</string>
+    <string name="placeholder_keep_existing_pin">Dejar en blanco para mantener el PIN actual</string>
+    <string name="placeholder_keep_existing_panic">Dejar en blanco para mantener la clave de pánico actual</string>
+    <string name="settings_rule_error">Debes mantener activo al menos un método de autenticación (PIN o Huella).</string>
+    <string name="settings_save_success">Ajustes de seguridad actualizados correctamente.</string>
+    <string name="settings_save_button">Guardar ajustes</string>
+</resources>
